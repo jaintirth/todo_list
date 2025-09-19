@@ -1,0 +1,42 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Django stuff
+*.log
+*.pot
+*.py,cover
+db.sqlite3
+media/
+
+# Static files (can be collected again)
+staticfiles/
+static/
+
+# Environment variables / secrets
+.env
+*.env
+
+# VS Code / IDE
+.vscode/
+.idea/
+*.swp
+
+# macOS
+.DS_Store
+
+# Virtual environment
+venv/
+env/
+ENV/
+.venv/
